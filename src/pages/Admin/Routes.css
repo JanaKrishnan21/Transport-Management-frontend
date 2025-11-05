@@ -1,0 +1,11 @@
+.routes-container {
+  padding: 20px;
+}
+
+.routes-container h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+input.uppercase-input {
+  text-transform: uppercase;
+}

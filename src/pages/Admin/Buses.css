@@ -1,0 +1,19 @@
+.buses-container {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+
+.buses-container h2 {
+  margin-bottom: 20px;
+  color: #343333;
+
+}
+input.uppercase-input {
+  text-transform: uppercase;
+}
+
+
+
